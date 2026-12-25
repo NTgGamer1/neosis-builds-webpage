@@ -6,8 +6,16 @@ const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], weight: ["500", "700"],
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-jetbrains-mono" });
 
 export const metadata = {
-  title: "Neosis Builds",
-  description: "A community-driven engineering collective.",
+  title: "NEOSIS BUILDS — Build Together. Go Beyond.",
+  description:
+    "A community-driven engineering collective bringing developers, students, and curious builders together through hackathons, collaborative projects, and shared learning.",
+  openGraph: {
+    title: "NEOSIS BUILDS — Build Together. Go Beyond.",
+    description:
+      "Celebrate. Compete. Learn. Together. A community-driven engineering collective founded by Nikhil Maurya.",
+    type: "website",
+    siteName: "NEOSIS BUILDS",
+  },
 };
 
 export default function RootLayout({ children }) {
