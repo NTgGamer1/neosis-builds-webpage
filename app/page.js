@@ -4,6 +4,7 @@ import FounderSection from "@/components/sections/founder-section";
 import TeamSection from "@/components/sections/team-section";
 import InitiativesSection from "@/components/sections/initiatives-section";
 import JourneySection from "@/components/sections/journey-section";
+import ContactFooter from "@/components/sections/contact-footer";
 
 export default function HomePage() {
   return (
@@ -30,6 +31,7 @@ export default function HomePage() {
         <InitiativesSection />
         <JourneySection />
       </main>
+      <ContactFooter />
     </>
   );
 }
