@@ -1,5 +1,6 @@
 import SiteNavbar from "@/components/navigation/site-navbar";
 import AboutSection from "@/components/sections/about-section";
+import FounderSection from "@/components/sections/founder-section";
 
 export default function HomePage() {
   return (
@@ -21,6 +22,7 @@ export default function HomePage() {
           </section>
         </div>
         <AboutSection />
+        <FounderSection />
       </main>
     </>
   );
