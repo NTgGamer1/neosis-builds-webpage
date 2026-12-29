@@ -1,24 +1,26 @@
+import Reveal from "@/components/ui/reveal";
+
 const INITIATIVE_TRACKS = [
   {
     track: "TRACK 01",
-    status: "IN PROGRESS",
-    title: "Applied Prototypes & Experiments",
+    status: "ACTIVE",
+    title: "Hackathon & Competition Squads",
     description:
-      "Developing practical software tools, hardware explorations, and AI/ML experiments built to solve real problems rather than sit in slides.",
+      "Assembling cross-functional teams to compete across campus and regional hackathons—going from rough problem statement to live demo under tight constraints.",
   },
   {
     track: "TRACK 02",
-    status: "ACTIVE",
-    title: "Hackathon & Competition Teams",
+    status: "IN PROGRESS",
+    title: "Applied Software & AI/ML Builds",
     description:
-      "Forming focused engineering squads to compete under tight deadlines, ship working demos, and sharpen execution under pressure.",
+      "Shipping practical web applications, developer utilities, and applied AI/ML experiments grounded in real use cases rather than slide decks.",
   },
   {
     track: "TRACK 03",
-    status: "FOUNDATION",
-    title: "Shared Engineering Culture",
+    status: "NEXT UP",
+    title: "The Neosis Community Platform",
     description:
-      "Establishing open technical documentation, peer code reviews, and hands-on learning sessions as the collective matures.",
+      "Incrementally developing an open community hub for builder profiles, team formation, hackathon discovery, and transparent contribution recognition.",
   },
 ];
 
@@ -28,10 +30,10 @@ export default function InitiativesSection() {
     <section
       id="our-work"
       aria-labelledby="initiatives-title"
-      className="scroll-mt-20 border-b border-outline-variant py-section-sm lg:py-section-lg"
+      className="scroll-mt-[84px] border-b border-outline-variant py-section-sm lg:py-section-lg"
     >
       <div className="site-shell flex flex-col gap-gutter-lg lg:gap-gutter-xl">
-        <div className="grid grid-cols-1 items-end gap-gutter-md lg:grid-cols-12 lg:gap-gutter-lg">
+        <Reveal className="grid grid-cols-1 items-end gap-gutter-md lg:grid-cols-12 lg:gap-gutter-lg">
           <div className="flex flex-col gap-gutter-xs lg:col-span-7 lg:gap-gutter-sm">
             <span className="font-mono text-[13px] leading-[18px] tracking-[0.04em] text-muted-grey uppercase">
               04 / WHAT WE&apos;RE BUILDING
@@ -40,37 +42,36 @@ export default function InitiativesSection() {
               id="initiatives-title"
               className="m-0 font-headline text-[26px] leading-[32px] font-bold tracking-[-0.4px] text-on-surface text-balance lg:text-[32px] lg:leading-[38px] lg:tracking-[-0.5px]"
             >
-              Focused Initiatives &amp; Engineering Direction.
+              Three Tracks From Curiosity to Shipped Work.
             </h2>
           </div>
 
           <p className="m-0 font-body text-[15px] leading-[24px] text-on-surface-variant text-pretty lg:col-span-5">
-            Rather than running a public directory, NEOSIS BUILDS focuses on three core tracks that
-            turn curiosity into tangible engineering outcomes.
+            We keep our focus deliberate—turning student curiosity into real prototypes,
+            competition squads, and an engineering platform built in the open.
           </p>
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 items-stretch gap-gutter-md lg:grid-cols-3 lg:gap-gutter-lg">
-          {INITIATIVE_TRACKS.map(({ track, status, title, description }) => (
-            <article
-              key={track}
-              className="flex h-full flex-col gap-gutter-sm rounded-md border border-outline-variant bg-surface-container p-gutter-md lg:gap-gutter-md lg:p-gutter-lg"
-            >
-              <div className="flex items-center justify-between border-b border-outline-variant pb-2 lg:pb-3">
-                <span className="font-mono text-[13px] leading-[18px] tracking-[0.04em] text-electric-lime">
-                  {track}
-                </span>
-                <span className="font-mono text-[13px] leading-[18px] tracking-[0.04em] text-muted-grey">
-                  {status}
-                </span>
-              </div>
-              <h3 className="m-0 font-headline text-[20px] leading-[26px] font-medium tracking-[-0.15px] text-on-surface lg:text-[22px] lg:leading-[28px] lg:tracking-[-0.2px]">
-                {title}
-              </h3>
-              <p className="m-0 font-body text-[15px] leading-[24px] text-on-surface-variant text-pretty">
-                {description}
-              </p>
-            </article>
+          {INITIATIVE_TRACKS.map(({ track, status, title, description }, index) => (
+            <Reveal key={track} delay={index * 80} className="h-full">
+              <article className="flex h-full flex-col gap-gutter-sm rounded-md border border-outline-variant bg-surface-container p-gutter-md transition-all duration-200 hover:-translate-y-0.5 hover:border-outline lg:gap-gutter-md lg:p-gutter-lg">
+                <div className="flex items-center justify-between border-b border-outline-variant pb-2 lg:pb-3">
+                  <span className="font-mono text-[13px] leading-[18px] tracking-[0.04em] text-electric-lime">
+                    {track}
+                  </span>
+                  <span className="font-mono text-[13px] leading-[18px] tracking-[0.04em] text-muted-grey">
+                    {status}
+                  </span>
+                </div>
+                <h3 className="m-0 font-headline text-[20px] leading-[26px] font-medium tracking-[-0.15px] text-on-surface lg:text-[22px] lg:leading-[28px] lg:tracking-[-0.2px]">
+                  {title}
+                </h3>
+                <p className="m-0 font-body text-[15px] leading-[24px] text-on-surface-variant text-pretty">
+                  {description}
+                </p>
+              </article>
+            </Reveal>
           ))}
         </div>
       </div>

@@ -1,13 +1,14 @@
 import Image from "next/image";
+import Reveal from "@/components/ui/reveal";
 
 const FOUNDER = {
   name: "Nikhil Maurya",
   handle: "NTgGamer1",
   role: "Founder, NEOSIS BUILDS",
-  photoSrc: "/assets/founder/nikhil-maurya.png",
-  photoAlt: "Portrait of Nikhil Maurya, founder of NEOSIS BUILDS",
-  photoWidth: 1102,
-  photoHeight: 1427,
+  photoSrc: "/assets/core_members/nikhil-maurya.webp",
+  photoAlt: "Nikhil Maurya, founder of NEOSIS BUILDS",
+  photoWidth: 800,
+  photoHeight: 1036,
   background:
     "B.Tech Computer Science & Engineering (AI & ML) student at Delhi Technical Campus, Noida. Full-stack developer working with React, JavaScript, and Python across web applications, automation tools, and applied AI/ML experiments.",
   motivation:
@@ -27,11 +28,10 @@ export default function FounderSection() {
     <section
       id="founder"
       aria-labelledby="founder-title"
-      className="scroll-mt-20 border-b border-outline-variant py-section-sm lg:py-section-lg"
-    >
+      className="scroll-mt-[84px] border-b border-outline-variant py-section-sm lg:py-section-lg">
       <div className="site-shell grid grid-cols-1 items-start gap-gutter-lg lg:grid-cols-12 lg:gap-gutter-xl">
-        <div className="lg:col-span-4">
-          <div className="overflow-hidden rounded-md border border-outline-variant bg-surface-container">
+        <Reveal className="lg:col-span-4">
+          <div className="overflow-hidden rounded-md border border-outline-variant bg-surface-container transition-colors duration-200 hover:border-outline">
             <div className="aspect-[4/5] border-b border-outline-variant bg-surface-low">
               <Image
                 src={FOUNDER.photoSrc}
@@ -60,25 +60,23 @@ export default function FounderSection() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-sm border border-outline-variant bg-surface-low px-2.5 py-1 font-mono text-[12px] leading-[16px] text-on-surface-variant transition-colors hover:border-electric-lime hover:text-on-surface"
-                  >
+                    className="rounded-sm border border-outline-variant bg-surface-low px-2.5 py-1 font-mono text-[12px] leading-[16px] text-on-surface-variant transition-colors hover:border-electric-lime hover:text-on-surface">
                     {link.label} ↗
                   </a>
                 ))}
               </div>
             </div>
           </div>
-        </div>
+        </Reveal>
 
-        <div className="flex flex-col gap-gutter-md lg:col-span-8 lg:gap-gutter-lg">
+        <Reveal delay={90} className="flex flex-col gap-gutter-md lg:col-span-8 lg:gap-gutter-lg">
           <div className="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
             <span className="font-mono text-[13px] leading-[18px] tracking-[0.04em] text-muted-grey uppercase">
               02 / FOUNDER
             </span>
             <h2
               id="founder-title"
-              className="m-0 font-headline text-[26px] leading-[32px] font-bold tracking-[-0.4px] text-on-surface text-balance lg:text-[32px] lg:leading-[38px] lg:tracking-[-0.5px]"
-            >
+              className="m-0 font-headline text-[26px] leading-[32px] font-bold tracking-[-0.4px] text-on-surface text-balance lg:text-[32px] lg:leading-[38px] lg:tracking-[-0.5px]">
               Meet {FOUNDER.name}.
             </h2>
           </div>
@@ -111,7 +109,7 @@ export default function FounderSection() {
               {FOUNDER.vision}
             </p>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

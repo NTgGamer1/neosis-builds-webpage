@@ -8,11 +8,17 @@ const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"
 export const metadata = {
   title: "NEOSIS BUILDS — Build Together. Go Beyond.",
   description:
-    "A community-driven engineering collective bringing developers, students, and curious builders together through hackathons, collaborative projects, and shared learning.",
+    "A college-first engineering collective bringing student developers and curious builders together to ship real projects, compete in hackathons, and learn together.",
+  icons: {
+    icon: [
+      { url: "/assets/brand/neosis-symbol-dark.svg", media: "(prefers-color-scheme: light)" },
+      { url: "/assets/brand/neosis-symbol-light.svg", media: "(prefers-color-scheme: dark)" },
+    ],
+  },
   openGraph: {
     title: "NEOSIS BUILDS — Build Together. Go Beyond.",
     description:
-      "Celebrate. Compete. Learn. Together. A community-driven engineering collective founded by Nikhil Maurya.",
+      "Celebrate. Compete. Learn. Together. A college-first engineering collective founded by Nikhil Maurya.",
     type: "website",
     siteName: "NEOSIS BUILDS",
   },
