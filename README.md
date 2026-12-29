@@ -29,9 +29,12 @@ We're starting small, with our college community, and building towards something
 
 Neosis Builds is being developed in stages.
 
-Our initial focus is establishing the public identity of the initiative and introducing the people behind it.
+The public identity website is live at
+[neosis-builds-webpage.vercel.app](https://neosis-builds-webpage.vercel.app).
+It introduces the initiative, founder, core team, active tracks and verified journey.
 
-The longer-term vision includes:
+In parallel, the `dev` branch is now building the complete Neosis community platform.
+The platform's planned scope includes:
 
 - A community of builders and developers.
 - Hackathon discovery and participation.
@@ -52,13 +55,11 @@ The initiative is intended to recognize everyone who contributes to its growth. 
 
 ## Our Journey
 
-We're at the beginning.
+We are in the first public-release stage, and the launch website is live.
 
-The first public website will introduce Neosis Builds, its vision, founder and initial team.
-
-After that, collaborative development of the actual community platform will begin.
-
-We want to document the journey honestly: the experiments, projects, hackathons, achievements, failures and lessons along the way.
+The `dev` branch is building the complete community platform incrementally.
+We will document the journey honestly: the experiments, projects, hackathons,
+achievements, failures and lessons along the way.
 
 ## Technology
 
@@ -83,16 +84,18 @@ If you're interested in engineering, software development, hackathons or buildin
 
 ## Development Status
 
-<sub>Early-stage initiative · Initial public release in development</sub>
-
-This repository is being established before the first build.
+<sub>Release 1 live · Full community platform in development</sub>
 
 The project has two development tracks:
 
 | Branch | Purpose |
 |---|---|
-| `main` | Public announcement website |
-| `dev` | Collaborative development of the future platform |
+| `main` | Live public announcement website |
+| `dev` | Complete community platform development |
+
+The public website is deployed on Vercel. The `dev` branch is working toward
+authentication, member profiles, teams, hackathons, projects, collaboration,
+leaderboards and administration.
 
 See [ROADMAP.md](ROADMAP.md) for the planned development stages and [AGENTS.md](AGENTS.md) for contributor and AI-agent guidelines.
 
