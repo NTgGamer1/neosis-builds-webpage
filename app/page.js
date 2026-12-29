@@ -4,6 +4,7 @@ import FounderSection from "@/components/sections/founder-section";
 import TeamSection from "@/components/sections/team-section";
 import InitiativesSection from "@/components/sections/initiatives-section";
 import JourneySection from "@/components/sections/journey-section";
+import FaqSection from "@/components/sections/faq-section";
 import ContactFooter from "@/components/sections/contact-footer";
 
 export default function HomePage() {
@@ -52,6 +53,7 @@ export default function HomePage() {
         <TeamSection />
         <InitiativesSection />
         <JourneySection />
+        <FaqSection />
       </main>
       <ContactFooter />
     </>

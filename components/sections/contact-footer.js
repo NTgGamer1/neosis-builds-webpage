@@ -28,6 +28,7 @@ const FOOTER_LINKS = [
   { label: "Team", href: "#team" },
   { label: "Our Work", href: "#our-work" },
   { label: "Journey", href: "#journey" },
+  { label: "FAQ", href: "#faq" },
 ];
 
 /** Contact CTA card and site footer with verified channels and navigation. */
